@@ -20,14 +20,14 @@
 | Модуль | Возможности |
 | :--- | :--- |
 | **Live2D-оверлей** | Чистый прозрачный фон без рамок, живая мимика и синхронный липсинк 1:1 |
-| **Аватары** | 10 Live2D-моделей, свои палитры субтитров и импорт `.zip` |
+| **Аватары** | 17 Live2D-моделей, свои палитры субтитров и импорт `.zip` |
 | **Голос и сознание** | 10 тембров речи, 5 характеров и мгновенный голосовой диалог |
 | **Агент Windows** | 4 режима доступа: `Запрос проверки`, `Обычный`, `Авто`, `Турбо` |
 | **Сеть и ключи** | Мульти-ключи с авто-переключением при `429` и авто-восстановлением после обрыва сети |
 | **Оформление** | 4 студийные темы (`Graphite Noir`, `Nordic Slate`, `Velvet Dusk`, `Porcelain Studio`) |
 
 <div align="center">
-<img src="assets/preview_permissions.png" width="820" alt="Moshi Local Permissions" />
+<img src="assets/preview_avatars_17.png" width="820" alt="Moshi 17 Live2D Avatars" /><br/><br/><img src="assets/preview_permissions.png" width="820" alt="Moshi Local Permissions" />
 </div>
 
 ## Быстрый старт (тестовая сборка)
