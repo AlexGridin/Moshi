@@ -1,26 +1,42 @@
-# Moshi — Desktop AI Companion & Agent (Windows)
+<div align="center">
 
-Компактный тестовый релиз **Moshi** для Windows (**без исходного кода**).
+# Moshi
 
-![Moshi Overlay](assets/preview_overlay.png)
+**Desktop AI Companion & Autonomous Windows Agent**
+
+[![Download](https://img.shields.io/badge/Download-Moshi.exe%20(v1.0--test)-7c5cff?style=for-the-badge)](https://github.com/AlexGridin/Moshi/releases/latest)
+[![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-18181b?style=for-the-badge)](https://github.com/AlexGridin/Moshi)
+[![Profile](https://img.shields.io/badge/GitHub-AlexGridin-0ea5e9?style=for-the-badge)](https://github.com/AlexGridin)
+
+<br/>
+
+<img src="assets/preview_overlay.png" width="820" alt="Moshi Live2D Overlay" />
+
+</div>
+
+---
 
 ## Что умеет
-- **Live2D-оверлей без рамок** — прозрачный фон, мимика и точный липсинк под каждую фразу.
-- **10 Live2D-аватаров** — быстрая смена образа, свои палитры субтитров и импорт `.zip`.
-- **Голосовой режим и сознание** — 10 тембров речи, 5 характеров и живой голосовой диалог.
-- **Автономный агент на Windows** — 4 режима доступа: `Запрос проверки`, `Обычный`, `Авто`, `Турбо`.
-- **Мульти-ключи и авто-восстановление сети** — авто-failover при лимитах (`429`) и мгновенный сброс соединений после обрыва интернета.
-- **4 студийные темы** — `Graphite Noir`, `Nordic Slate`, `Velvet Dusk`, `Porcelain Studio`.
+| Модуль | Возможности |
+| :--- | :--- |
+| **Live2D-оверлей** | Чистый прозрачный фон без рамок, живая мимика и синхронный липсинк 1:1 |
+| **Аватары** | 10 Live2D-моделей, свои палитры субтитров и импорт `.zip` |
+| **Голос и сознание** | 10 тембров речи, 5 характеров и мгновенный голосовой диалог |
+| **Агент Windows** | 4 режима доступа: `Запрос проверки`, `Обычный`, `Авто`, `Турбо` |
+| **Сеть и ключи** | Мульти-ключи с авто-переключением при `429` и авто-восстановлением после обрыва сети |
+| **Оформление** | 4 студийные темы (`Graphite Noir`, `Nordic Slate`, `Velvet Dusk`, `Porcelain Studio`) |
 
-![Moshi Permissions](assets/preview_permissions.png)
+<div align="center">
+<img src="assets/preview_permissions.png" width="820" alt="Moshi Local Permissions" />
+</div>
 
-## Скачать и запустить (тестовая сборка)
+## Быстрый старт (тестовая сборка)
 1. Скачайте **`Moshi.exe`** из раздела [**Releases → v1.0-test**](https://github.com/AlexGridin/Moshi/releases/latest).
-2. Запустите файл и добавьте свой API-ключ во вкладке **«Ключи»**.
+2. Запустите приложение и добавьте свой API-ключ во вкладке **«Ключи»**.
 
 ## Требования
 - Windows 10 / 11 (x64)
 - WebView2 Runtime (встроен в Windows 11)
 
-> Профиль автора: [github.com/AlexGridin](https://github.com/AlexGridin)  
-> Тестовая публикация бинарной сборки. Исходный код в этот репозиторий не включён.
+> Автор: [github.com/AlexGridin](https://github.com/AlexGridin)  
+> Тестовая публикация закрытой сборки — исходный код в репозиторий не включён.
