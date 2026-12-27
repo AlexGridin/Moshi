@@ -2,43 +2,112 @@
 
 # Moshi
 
-**Бесплатный десктопный ИИ-компаньон и автономный агент для Windows**
+**100% бесплатный десктопный ИИ-компаньон и автономный агент для Windows**
 
-[![Download](https://img.shields.io/badge/Скачать-Moshi.exe%20(FREE)-10b981?style=for-the-badge)](https://github.com/AlexGridin/Moshi/releases/latest)
-[![License](https://img.shields.io/badge/Цена-100%25%20Бесплатно-7c5cff?style=for-the-badge)](https://github.com/AlexGridin/Moshi)
-[![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-18181b?style=for-the-badge)](https://github.com/AlexGridin/Moshi)
+[![Download](https://img.shields.io/badge/Скачать-Moshi.exe%20(v1.0)-10b981?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/AlexGridin/Moshi/releases/latest)
+[![Free](https://img.shields.io/badge/Цена-100%25%20FREE-7c5cff?style=for-the-badge)](https://github.com/AlexGridin/Moshi)
 [![Telegram](https://img.shields.io/badge/Telegram-%40AlxeGridin-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AlxeGridin)
+[![Models](https://img.shields.io/badge/Live2D-17%20моделей-ec4899?style=for-the-badge)](#-17-live2d-моделей)
 
 <br/>
 
-<img src="assets/preview_avatars_17.png" width="840" alt="Moshi 17 Live2D Avatars" />
+<img src="assets/preview_avatars_17.png" width="880" alt="Moshi — 17 Live2D моделей" />
 
 </div>
 
 ---
 
-## Что внутри — всё бесплатно
-| Модуль | Возможности |
-| :--- | :--- |
-| **17 Live2D-моделей** | Аниме-девочки, парень-фембой Акено и другие образы + импорт своих `.zip` |
-| **Оверлей без рамок** | Прозрачный фон, живая мимика и точный липсинк под каждую фразу |
-| **Живые голоса** | 10 тембров речи (`Лёгкий`, `Милый`, `Бархатный`, `Дерзкий`, `Сладкий` и др.) и 5 характеров |
-| **Агент Windows** | 4 режима доступа: `Запрос проверки`, `Обычный`, `Авто`, `Турбо` |
-| **Ключи и сеть** | Мульти-ключи с авто-переключением при `429` и авто-восстановлением после обрыва интернета |
-| **4 студийные темы** | `Graphite Noir`, `Nordic Slate`, `Velvet Dusk`, `Porcelain Studio` |
+## 🔥 Почему Moshi
+
+- **Живой Live2D-оверлей без рамок** — прозрачный фон поверх любых окон, мигание, дыхание, эмоции и точный липсинк под каждую фразу.
+- **17 готовых Live2D-моделей** — аниме-девочки, парень-фембой Акено и другие образы + импорт любых своих `.zip`-моделей.
+- **Реальные нейросетевые голоса** — 10 тембров речи и 5 характеров прямо внутри окна **«Сознание»**.
+- **Автономный агент на Windows** — управляет файлами, терминалом, окнами, буфером обмена, мышью/клавиатурой и делает реальный рендер видео/кода.
+- **4 режима доступа** — `Запрос проверки`, `Обычный`, `Авто`, `Турбо`.
+- **Никаких обрывов и пауз** — мульти-ключи с авто-переключением при `429` + автоматическое восстановление сокетов после пропадания интернета.
+- **4 студийные темы** — `Graphite Noir`, `Nordic Slate`, `Velvet Dusk`, `Porcelain Studio`.
+- **Полностью бесплатно** — без подписок, скрытых платежей и ограничений по количеству ключей.
 
 <div align="center">
-<img src="assets/preview_overlay.png" width="840" alt="Moshi Live2D Overlay" />
+<img src="assets/preview_overlay.png" width="820" alt="Moshi Live2D Overlay" />
 <br/><br/>
-<img src="assets/preview_permissions.png" width="840" alt="Moshi Local Permissions" />
+<img src="assets/preview_permissions.png" width="820" alt="Moshi Local Permissions" />
 </div>
 
-## Скачать и запустить (100% FREE)
-1. Скачайте **`Moshi.exe`** из [**Releases → Moshi v1.0**](https://github.com/AlexGridin/Moshi/releases/latest).
-2. Запустите файл и добавьте свой API-ключ во вкладке **«Ключи»**.
+---
 
-## Требования
-- Windows 10 / 11 (x64)
-- WebView2 Runtime (встроен в Windows 11)
+## 🚀 Эволюция версий
 
-> Автор: [github.com/AlexGridin](https://github.com/AlexGridin) · Полностью бесплатно
+| Версия | Что появилось |
+| :--- | :--- |
+| **`v0.1`** | Первый прототип чата и базовый вывод модели поверх окна |
+| **`v0.5`** | Live2D-анимация, мимика, липсинк 1:1, голосовой режим, 10 тембров и 5 характеров |
+| **`v0.8`** | 17 Live2D-моделей, индивидуальные цвета субтитров, 4 студийные темы и импорт `.zip` |
+| **`v1.0` (актуальная)** | 4 режима доступа агента (`Турбо`), авто-failover при `429`, авто-восстановление после обрыва сети, чистый оверлей без рамок |
+
+---
+
+## 🎭 17 Live2D-моделей
+
+| Категория | Персонажи |
+| :--- | :--- |
+| **Аниме-девочки** | Камелия (`Camellya`), Фуга (`Tingyun`), Искорка (`Sparkle`), Март 7 (`March 7th`), Белль (`Belle ZZZ`), Фувака (`Fuwaka`), Снежана (`Ice Girl`), Гань Юй (`Ganyu Maid`), Энджи (`Angel Dog`), Хохо (`Huohuo`), Хакуко (`Hakuko`), Мику (`Miku`), Ливероид (`LiveroiD`), Эпсилон (`Epsilon`), Пуэра (`Puerincatenis`), Тоска (`Tosca`) |
+| **Другой образ** | Акено (`Фембой` — отдельный персонаж с мужским родом и сладким голосом) |
+
+---
+
+## 🎙 10 тембров голоса и 5 характеров
+
+**Тембры:** `Лёгкий` · `Тёплый` · `Реалистичный` · `Придурковатый` · `Бархатный` · `Деловой` · `Милый` · `Дерзкий` · `Тихий` · `Сладкий (Фембой)`
+
+**Характеры:** `Приятная и тёплая` · `Живая и остроумная` · `Пошлая и игривая` · `Спокойная и мягкая` · `Собранный ассистент`
+
+---
+
+## ⌨️ Горячие клавиши и управление
+- **`Ctrl + Shift + X`** — экстренная остановка любого фонового действия агента.
+- **`Alt` (удержание)** — клик сквозь модель по окнам позади неё.
+- **Колесо мыши по модели** — мгновенный масштаб аватара.
+- **`Ctrl + K`** — быстрая палитра команд в студии.
+- **`Ctrl + N`** — новый диалог.
+
+---
+
+## 📥 Установка (Windows 10 / 11)
+1. Скачайте **`Moshi.exe`** из раздела [**Releases → Moshi v1.0**](https://github.com/AlexGridin/Moshi/releases/latest).
+2. Запустите файл (установщик не нужен).
+3. Перейдите в **«Ключи»** и добавьте один или несколько API-ключей (Google AI Studio / OpenAI-совместимые провайдеры).
+
+---
+
+## ❓ FAQ
+
+<details>
+<summary><b>Это правда бесплатно?</b></summary>
+Да, сама программа Moshi полностью бесплатна и без подписок. Вы подключаете свои собственные API-ключи (в том числе бесплатные ключи Google AI Studio).
+</details>
+
+<details>
+<summary><b>Что делать, если пропал интернет?</b></summary>
+Перезапускать ничего не нужно — начиная с v1.0 Moshi автоматически сбрасывает зависшие соединения и кулдауны сразу после возврата сети.
+</details>
+
+<details>
+<summary><b>Можно ли добавить свою Live2D-модель?</b></summary>
+Да! Откройте вкладку <b>«Аватары» → «Импорт .zip»</b> и выберите архив с вашей моделью (<code>.model3.json</code>).
+</details>
+
+<details>
+<summary><b>Где следить за обновлениями и новыми роликами?</b></summary>
+В Telegram-канале <a href="https://t.me/AlxeGridin"><b>@AlxeGridin</b></a>.
+</details>
+
+---
+
+<div align="center">
+
+**Telegram:** [t.me/AlxeGridin](https://t.me/AlxeGridin) · **GitHub:** [github.com/AlexGridin](https://github.com/AlexGridin)
+
+<sub>Сделано под Windows 10/11 (x64) · WebView2 Runtime</sub>
+
+</div>
