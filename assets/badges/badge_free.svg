@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="30" viewBox="0 0 112 30" role="img" aria-label="Price: Free">
+  <clipPath id="r"><rect width="112" height="30" rx="7" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="60" height="30" fill="#21262d"/>
+    <rect x="60" width="52" height="30" fill="#7c5cff"/>
+    <rect width="112" height="30" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  </g>
+  <g fill="#f0f6fc" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.4">
+    <text x="30.0" y="19.5">PRICE</text>
+    <text x="86.0" y="19.5" fill="#ffffff" font-weight="700">FREE</text>
+  </g>
+</svg>
