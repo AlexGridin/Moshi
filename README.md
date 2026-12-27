@@ -7,6 +7,7 @@
 [![Download](https://img.shields.io/badge/Скачать-Moshi.exe%20(FREE)-10b981?style=for-the-badge)](https://github.com/AlexGridin/Moshi/releases/latest)
 [![License](https://img.shields.io/badge/Цена-100%25%20Бесплатно-7c5cff?style=for-the-badge)](https://github.com/AlexGridin/Moshi)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-18181b?style=for-the-badge)](https://github.com/AlexGridin/Moshi)
+[![Telegram](https://img.shields.io/badge/Telegram-%40AlxeGridin-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AlxeGridin)
 
 <br/>
 
