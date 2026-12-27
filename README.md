@@ -1,6 +1,6 @@
 # Moshi
 
-Десктопный ИИ-компаньон и автономный агент для Windows, написанный на **Rust**.
+Десктопный ИИ-компаньон и автономный агент для **Windows, Linux и macOS**, написанный на **Rust**.
 
 [Скачать v1.0](https://github.com/AlexGridin/Moshi/releases/latest) · [API-ключи](#api-ключи) · [Telegram](https://t.me/AlxeGridin)
 
@@ -8,18 +8,19 @@
 
 <img src="assets/preview_avatars_17.png" width="100%" alt="Moshi — 17 Live2D-моделей" />
 
-## Установка
+## Скачать
 
-1. Скачайте `Moshi.exe` (`8.14 MB`) из [Releases](https://github.com/AlexGridin/Moshi/releases/latest).
-2. Запустите файл — установщик не нужен, на панели задач держится одно окно.
-3. Откройте вкладку **Ключи** и подключите свой API-ключ (или локальную Ollama / LM Studio).
+Все сборки лежат в [Releases → v1.0](https://github.com/AlexGridin/Moshi/releases/latest):
 
-## Платформы
+| Платформа | Файл | Примечание |
+| :--- | :--- | :--- |
+| Windows 10 / 11 (`x64`) | `Moshi.exe` | Без установщика, `8.14 MB`, одно окно |
+| macOS Apple Silicon (`M1–M4`) | `Moshi-macOS-arm64.dmg` | Без подписи Apple ID — см. ниже |
+| macOS Intel (`x64`) | `Moshi-macOS-x64.dmg` | Без подписи Apple ID — см. ниже |
+| Linux (`x64`) | `Moshi-Linux-x64.AppImage` / `.deb` | Ubuntu 22.04+ / Debian / универсальный |
 
-| Платформа | Статус |
-| :--- | :--- |
-| Windows 10 / 11 (`x64`) | Готово — `Moshi.exe` |
-| Linux (`AppImage` / `.deb`) | В планах (бинарник ещё не собран) |
+- **macOS (первый запуск):** правый клик по `Moshi.app` → **Открыть**, либо в терминале `xattr -cr /Applications/Moshi.app`.
+- **Linux AppImage:** `chmod +x Moshi-Linux-x64.AppImage && ./Moshi-Linux-x64.AppImage`.
 
 ## API-ключи
 
@@ -33,11 +34,11 @@
 
 ## Что внутри
 
-- **Rust + Tauri v2** — закрытый бинарник `8.14 MB`, минимальная нагрузка и авто-восстановление соединений после обрыва сети.
+- **Rust + Tauri v2** — нативная сборка под Windows, Linux и macOS, авто-восстановление соединений после обрыва сети.
 - **17 Live2D-моделей** — аниме-девочки, Акено и импорт своих `.zip` (`.model3.json`).
 - **Оверлей без рамок** — прозрачный фон поверх окон, мимика и липсинк под речь.
 - **Голос и характеры** — 10 тембров речи и 5 пресетов характера.
-- **Агент на ПК** — файлы, терминал, окна, буфер обмена, мышь/клавиатура и 4 режима доступа (`Запрос проверки`, `Обычный`, `Авто`, `Турбо`).
+- **Агент на ПК** — файлы, терминал, окна, буфер обмена и 4 режима доступа (`Запрос проверки`, `Обычный`, `Авто`, `Турбо`).
 - **4 темы интерфейса** — `Graphite Noir`, `Nordic Slate`, `Velvet Dusk`, `Porcelain Studio`.
 
 <img src="assets/preview_overlay.png" width="100%" alt="Moshi Live2D Overlay" />
@@ -67,13 +68,8 @@
 </details>
 
 <details>
-<summary>Есть ли сборка под Linux?</summary>
-Пока нет. Сейчас готова только версия для Windows 10/11 (x64); Linux (`AppImage` / `.deb`) запланирован отдельно.
-</details>
-
-<details>
 <summary>Где исходный код?</summary>
-В репозитории публикуются только готовые релизы `Moshi.exe` без исходного кода.
+В репозитории публикуются только готовые релизы для Windows, Linux и macOS без исходного кода.
 </details>
 
 ---
